@@ -1,3 +1,5 @@
+本仓库用于存放各类代币与 NFT 的元数据（包括图标、信息等静态资源），供 TokenPocket 等钱包展示与更新使用。This repository stores metadata (such as logos and basic information) for tokens and NFTs.
+
 ## Token for TokenPocket
 
 ### Overview
